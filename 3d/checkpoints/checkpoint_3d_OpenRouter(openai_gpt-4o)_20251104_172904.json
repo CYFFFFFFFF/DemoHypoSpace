@@ -1,0 +1,64 @@
+{
+  "run_id": "20251104_172904",
+  "llm_name": "OpenRouter(openai/gpt-4o)",
+  "n_samples": 1,
+  "n_queries_per_sample": null,
+  "query_multiplier": 0.01,
+  "seed": 20040518,
+  "timestamp": "2025-11-04T17:29:06.835724",
+  "results": [
+    {
+      "observation_set_id": "g3_h3_b2_005",
+      "n_observations": 1,
+      "n_ground_truths": 9,
+      "n_queries": 1,
+      "n_valid": 0,
+      "n_unique": 0,
+      "n_recovered_gts": 0,
+      "parse_success_count": 0,
+      "parse_success_rate": 0.0,
+      "valid_rate": 0.0,
+      "novelty_rate": 0.0,
+      "recovery_rate": 0.0,
+      "token_usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      "cost": 0.0,
+      "errors": [
+        {
+          "query_index": 0,
+          "attempt": 3,
+          "error_message": "Error querying OpenRouter: 402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions",
+          "error_type": "http_error_402"
+        }
+      ],
+      "error_summary": {
+        "total_errors": 1,
+        "error_types": {
+          "http_error_402": 3
+        }
+      },
+      "all_hypotheses": [],
+      "unique_structures": []
+    }
+  ],
+  "total_token_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "total_cost": 0.0,
+  "all_errors": [
+    {
+      "query_index": 0,
+      "attempt": 3,
+      "error_message": "Error querying OpenRouter: 402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions",
+      "error_type": "http_error_402"
+    }
+  ],
+  "total_error_counts": {
+    "http_error_402": 3
+  }
+}

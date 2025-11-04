@@ -1,0 +1,17 @@
+llm:
+  type: openrouter
+  models:
+    openrouter: "minimax/minimax-m2:free"
+    openai: Null
+    anthropic: Null
+  api_keys:
+    openrouter: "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"
+    openai: ""
+    anthropic: ""
+  temperature: 0.7
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+
